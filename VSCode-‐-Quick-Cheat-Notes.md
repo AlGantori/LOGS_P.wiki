@@ -8,8 +8,8 @@
 ### Find, Replace, ...
 1. F12 goto Definition
 2. Shift-F12 goto References
-3. Shift-Ctrl-F search across source files
-4. Shift-Ctrl-H search/replace across source files
+| Shift-Ctrl-F | search across source files |
+| Shift-Ctrl-H | search/replace across source files |
 
 ### Navigation...
 1. Alt-ForwardArrow Forward
