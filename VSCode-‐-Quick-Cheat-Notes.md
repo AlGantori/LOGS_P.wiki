@@ -2,7 +2,7 @@
 ### Find, Replace, ...
 
 | Keyboard Shortcut | Action |
-| --- | --- |
+| ---: | :--- |
 | **F12** | goto Definition |
 | **Shift-F12** | goto References |
 | **Shift-Ctrl-F** | search across source files |
@@ -11,7 +11,7 @@
 ### Navigation...
 
 | Keyboard Shortcut | Action |
-| --- | --- |
+| ---: | :--- |
 | **Alt-ForwardArrow** | Forward |
 | **Alt-BackArrow** | Backward |
 | **Ctrl-P** | goto to file |
@@ -22,7 +22,7 @@
 ### Find/Search in Files
 
 | Target / Scope | Description / Pattern |
-| --- | --- |
+| ---: | :--- |
 | **In selected Folders** | `./src/code, ./src/images` |
 | **Recursively and for all file extension** | `./src/**/*.html` |
 | **For all file extension** | `./src/*/*.html`<br>
@@ -32,7 +32,7 @@
 ### Editing...
 
 | Keyboard Shortcut | Action |
-| --- | --- |
+| ---: | :--- |
 | **Alt-Shift-F** | reformat |
 | **Shift-Alt-F** | Format |
 | **Ctrl-/** | toggle line comment |
@@ -40,7 +40,7 @@
 ### File and Open Tabs
 
 | Keyboard Shortcut | Action |
-| --- | --- |
+| ---: | :--- |
 | **Ctrl-B** | toggle side explorer bar |
 | **Ctrl-T** | list open files |
 | **Ctrl-J** | Console Open/Close |
@@ -48,7 +48,7 @@
 ### Collapsing, Folding....
 
 | Keyboard Shortcut / Link | Action / Command |
-| --- | --- |
+| ---: | 🥇 --- |
 | **Reference** | [[StackOverflow Reference](https://stackoverflow.com/questions/39718412/visual-studio-code-keyboard-shortcuts-expand-collapse-all)](https://stackoverflow.com/questions/39718412/visual-studio-code-keyboard-shortcuts-expand-collapse-all) |
 | **Ctrl+Shift+[` | Fold (collapse) region (`editor.fold`) |
 | **Ctrl+Shift+]** | Unfold (uncollapse) region (`editor.unfold`) |
@@ -56,6 +56,7 @@
 | **Ctrl+K Ctrl+]** | Unfold (uncollapse) all subregions (`editor.unfoldRecursively`) |
 | **Ctrl+K Ctrl+0** | Fold (collapse) all regions (`editor.foldAll`) |
 | **Ctrl+K Ctrl+J** | Unfold (uncollapse) all regions |
+
 
 
 ## Quick Cheat Notes
