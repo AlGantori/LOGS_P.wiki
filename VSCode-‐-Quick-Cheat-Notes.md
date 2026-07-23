@@ -1,3 +1,8 @@
+| Right Justified | Left Justified / Content |
+| :--- | :--- |
+| **Label 1:** | Value or text for the first row |
+| **Longer Label 2:** | Value or text for the second row |
+
 ## Quick Cheat Notes
 
 ### Find, Replace, ...
