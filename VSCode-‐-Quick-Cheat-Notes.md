@@ -1,7 +1,7 @@
-| Right Justified | Left Justified / Content |
-| :--- | :--- |
-| **Label 1:** | Value or text for the first row |
-| **Longer Label 2:** | Value or text for the second row |
+| Keyboard Shortcut | Action |
+| ---: | :--- |
+| **F12** | goto Definition |
+| **Shift-F12** | goto References |
 
 ## Quick Cheat Notes
 
