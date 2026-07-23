@@ -1,15 +1,14 @@
-| Keyboard Shortcut | Action |
-| ---: | :--- |
-| **F12** | goto Definition |
-| **Shift-F12** | goto References |
 
 ## Quick Cheat Notes
 
 ### Find, Replace, ...
-1. F12 goto Definition
-2. Shift-F12 goto References
+| Keyboard Shortcut | Action |
+| ---: | :--- |
+| **F12** | goto Definition |
+| **Shift-F12** | goto References |
 | Shift-Ctrl-F | search across source files |
 | Shift-Ctrl-H | search/replace across source files |
+
 
 ### Navigation...
 1. Alt-ForwardArrow Forward
