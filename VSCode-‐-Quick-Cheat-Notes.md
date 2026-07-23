@@ -27,7 +27,6 @@
 | **In selected Folders** | `./src/code, ./src/images` |
 | **Recursively and for all file extension** | `./src/**/*.html` |
 | **For all file extension** | `./src/*/*.html` |
-
 | **Reference** | [[StackOverflow Reference](https://stackoverflow.com/questions/60053690/how-to-search-for-files-in-different-directories-recursively-in-vscode)](https://stackoverflow.com/questions/60053690/how-to-search-for-files-in-different-directories-recursively-in-vscode) |
 
 ### Editing...
