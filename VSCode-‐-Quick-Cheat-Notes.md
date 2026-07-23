@@ -1,3 +1,4 @@
+## Quick Cheat Notes
 
 ### Find, Replace, ...
 
@@ -48,7 +49,7 @@
 ### Collapsing, Folding....
 
 | Keyboard Shortcut / Link | Action / Command |
-| ---: | 🥇 --- |
+| ---: | :--- |
 | **Reference** | [[StackOverflow Reference](https://stackoverflow.com/questions/39718412/visual-studio-code-keyboard-shortcuts-expand-collapse-all)](https://stackoverflow.com/questions/39718412/visual-studio-code-keyboard-shortcuts-expand-collapse-all) |
 | **Ctrl+Shift+[` | Fold (collapse) region (`editor.fold`) |
 | **Ctrl+Shift+]** | Unfold (uncollapse) region (`editor.unfold`) |
@@ -58,7 +59,7 @@
 | **Ctrl+K Ctrl+J** | Unfold (uncollapse) all regions |
 
 
-
+***
 ## Quick Cheat Notes
 
 ### Find, Replace, ...
