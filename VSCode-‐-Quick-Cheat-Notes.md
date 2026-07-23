@@ -1,3 +1,8 @@
+| Header 1 | Header 2 |
+| :--- | :--- |
+| **First line**<br>Second line | Normal cell |
+| Normal cell | **First line**<br>Second line  |
+
 ## Quick Cheat Notes
 
 ### Find, Replace, ...
